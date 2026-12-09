@@ -3038,6 +3038,50 @@
 		)
 		(uuid "feb5ebc9-7204-45fe-997d-635dc612348d")
 	)
+	(global_label "+5V"
+		(shape input)
+		(at 274.32 208.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0404e1bf-e548-4317-a632-82464bce0a28")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 274.32 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "06b9b9c2-ca65-43e1-b18a-cb6089aece6c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape input)
 		(at 219.71 48.26 180)
@@ -3060,28 +3104,6 @@
 			)
 		)
 	)
-	(global_label "+5V"
-		(shape input)
-		(at 274.32 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "08d35d90-2b06-4a0d-9b92-48d238484d15")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "GND"
 		(shape passive)
 		(at 144.78 41.91 180)
@@ -3094,6 +3116,28 @@
 		(uuid "0ce23900-1a99-4902-a6bc-51837e0938fd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 144.78 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 274.32 264.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0e25e486-9e63-4278-8ac0-9546811d0033")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 264.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3170,28 +3214,6 @@
 			)
 		)
 	)
-	(global_label "+5V"
-		(shape input)
-		(at 274.32 275.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1857ecb9-154f-4624-956e-f57d39cdf939")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "MUX_DIRECT0_RX_5V"
 		(shape output)
 		(at 128.27 53.34 0)
@@ -3238,6 +3260,50 @@
 	)
 	(global_label "+5V"
 		(shape input)
+		(at 274.32 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d81d13a-2ba9-425a-a557-820a366feb47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 274.32 278.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d8f54ad-f6b7-45ff-9dfd-8b379ea9972f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
 		(at 184.15 240.03 0)
 		(effects
 			(font
@@ -3260,16 +3326,16 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 274.32 210.82 0)
+		(at 274.32 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "20ff190e-1360-4319-b099-a7b15a180e88")
+		(uuid "211070a9-7514-489a-81c2-ce8eb155d0aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 210.82 0)
+			(at 274.32 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3292,50 +3358,6 @@
 		(uuid "25c3294f-914b-48b6-a804-9f88c5228c27")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 129.54 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 274.32 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "25f82d7a-4a70-4707-8bb3-e13b69c6178f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+5V"
-		(shape input)
-		(at 274.32 261.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "28cefb4a-e4b9-48be-b56a-1ac8e4a14de1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3414,28 +3436,6 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 274.32 231.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3443c6cc-96fb-44d4-8968-1e5c7457bcfa")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
 		(at 219.71 81.28 180)
 		(effects
 			(font
@@ -3480,60 +3480,16 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 274.32 278.13 0)
+		(at 274.32 196.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "36460599-cf12-4cec-9489-7594fa20b29a")
+		(uuid "364b6ebd-45c7-4a0e-accf-c2faff5b18e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 274.32 245.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "367d9e23-a8c6-4001-85e1-87b290e55b17")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 274.32 264.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "36a95844-3a0b-4754-acde-82fdacead502")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 264.16 0)
+			(at 274.32 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3588,18 +3544,18 @@
 			)
 		)
 	)
-	(global_label "+5V"
+	(global_label "GND"
 		(shape input)
-		(at 274.32 175.26 0)
+		(at 274.32 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "380f109c-7f64-43b1-806c-74a57e026c1c")
+		(uuid "379858d5-f52b-43d9-9c73-b4105423ec1e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 175.26 0)
+			(at 274.32 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3612,38 +3568,16 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 274.32 196.85 0)
+		(at 274.32 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "3ad3a97e-c75b-427c-a1f1-19b06a2ef723")
+		(uuid "3b8c997b-8a7e-42a2-9ef2-6934b26bce98")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+5V"
-		(shape input)
-		(at 274.32 228.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3ee6781a-77b8-4cc6-a965-bb46c5fe5820")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 228.6 0)
+			(at 274.32 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3666,6 +3600,28 @@
 		(uuid "3f3b83f0-5371-4a99-a8f4-f1953c353776")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 219.71 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 274.32 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "41d2804e-1f6c-499b-b8f4-16566402e5cb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3798,28 +3754,6 @@
 		(uuid "4e796151-4e2d-4bc7-a485-6258bbfc82a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 274.32 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+5V"
-		(shape input)
-		(at 274.32 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4fd91e5d-ac13-4004-8602-73414ba21117")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3984,6 +3918,28 @@
 			)
 		)
 	)
+	(global_label "+5V"
+		(shape input)
+		(at 274.32 242.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "70bda24b-1629-4f05-a107-a7a7e9e16d85")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape input)
 		(at 219.71 181.61 180)
@@ -4040,6 +3996,50 @@
 		(uuid "7d081c51-7dd1-4f5a-a729-1a3a8dc53dab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 274.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 274.32 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "81b83017-3b2e-453c-a5d8-0e6cf3cdd280")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 274.32 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "838f621a-c520-4f54-8e64-912fc788427e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4184,38 +4184,16 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 274.32 44.45 0)
+		(at 274.32 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "926d03fd-33ee-45d2-bfb5-702a69bcf589")
+		(uuid "926907cb-f9d9-425d-abc1-8eafe8ae6cfc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+5V"
-		(shape input)
-		(at 274.32 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9294a329-95fd-4fc7-b951-f948758fd937")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 60.96 0)
+			(at 274.32 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4228,60 +4206,16 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 274.32 163.83 0)
+		(at 274.32 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "93bf077a-5780-48f7-816f-067c4ea17492")
+		(uuid "926d03fd-33ee-45d2-bfb5-702a69bcf589")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+5V"
-		(shape input)
-		(at 274.32 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "95841657-8a36-4211-845f-3a44af552e1d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+5V"
-		(shape input)
-		(at 274.32 242.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "973e7cf6-1398-4106-ac6a-cd97ebbef82e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 242.57 0)
+			(at 274.32 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4304,6 +4238,28 @@
 		(uuid "98e33638-3cf0-49ec-bb35-ebeccc6b4f21")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 129.54 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 274.32 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "993ec02b-4f62-4bf8-8881-7ccaa32c8b2e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4404,28 +4360,6 @@
 	)
 	(global_label "+5V"
 		(shape input)
-		(at 274.32 194.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9fca622d-a3da-4424-acef-f88440a50cdb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+5V"
-		(shape input)
 		(at 181.61 104.14 0)
 		(effects
 			(font
@@ -4446,40 +4380,18 @@
 			)
 		)
 	)
-	(global_label "GND"
+	(global_label "+5V"
 		(shape input)
-		(at 274.32 129.54 0)
+		(at 274.32 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "a330601f-7478-40fc-8866-62905b32ec11")
+		(uuid "a68122bb-73a9-4113-8a90-8d2cb14c95a2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 274.32 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a6337084-7392-4d1d-959f-8cff7d651a8c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 143.51 0)
+			(at 274.32 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4558,38 +4470,16 @@
 	)
 	(global_label "+5V"
 		(shape input)
-		(at 274.32 161.29 0)
+		(at 274.32 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "b0a385b4-e081-4f31-b91a-72f930534767")
+		(uuid "b0166f1d-0efe-45d1-b5a4-ee9eccdc3ce7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 274.32 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b12e3e1f-51f8-4f12-b588-0fcf4f9547f7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 177.8 0)
+			(at 274.32 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4622,62 +4512,18 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape input)
-		(at 274.32 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c0062970-5dc5-4c76-aa96-c887e625efef")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "+5V"
 		(shape input)
-		(at 274.32 208.28 0)
+		(at 274.32 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "c08dd418-c31c-411d-8f9c-f32bfe82f764")
+		(uuid "c30911c2-31b0-4d30-89ec-2dc56f546688")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 274.32 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c22a84e6-d43d-4131-86b4-74d5d79d9004")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 63.5 0)
+			(at 274.32 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4754,18 +4600,40 @@
 			)
 		)
 	)
-	(global_label "GND"
+	(global_label "+5V"
 		(shape input)
-		(at 274.32 77.47 0)
+		(at 274.32 175.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "d64e2b3a-0138-499f-9b06-43bc146fc5d6")
+		(uuid "d2a3be7f-2433-4d16-ab46-e513067cea50")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 77.47 0)
+			(at 274.32 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 274.32 275.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d3e593e5-a450-46eb-bfec-19720f338996")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 275.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4800,16 +4668,16 @@
 	)
 	(global_label "+5V"
 		(shape input)
-		(at 219.71 226.06 180)
+		(at 274.32 261.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "ddea3d75-a3d3-45fa-9558-31a47c0a8c10")
+		(uuid "dbe9629e-902c-496d-9db3-d398048c37cf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 219.71 226.06 0)
+			(at 274.32 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4822,16 +4690,16 @@
 	)
 	(global_label "+5V"
 		(shape input)
-		(at 274.32 74.93 0)
+		(at 219.71 226.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "de5aee89-6b57-4b01-9a5b-6a1e6ad083ec")
+		(uuid "ddea3d75-a3d3-45fa-9558-31a47c0a8c10")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 74.93 0)
+			(at 219.71 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4864,18 +4732,40 @@
 			)
 		)
 	)
-	(global_label "+5V"
+	(global_label "GND"
 		(shape input)
-		(at 274.32 140.97 0)
+		(at 274.32 245.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "e96f5761-50ba-4d73-9b72-079658e124b3")
+		(uuid "e27e92b4-02fd-460d-b06f-a49be4951f63")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 140.97 0)
+			(at 274.32 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 274.32 231.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e47892c4-ccf3-40e9-b0c5-d88522ccbf21")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4908,6 +4798,50 @@
 			)
 		)
 	)
+	(global_label "+5V"
+		(shape input)
+		(at 274.32 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ecd2d83c-9cf6-4daf-a485-42433912bc4b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 274.32 210.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ef6632af-9d61-40d2-a506-321dc5b51bf8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape input)
 		(at 147.32 171.45 180)
@@ -4920,6 +4854,28 @@
 		(uuid "ef6c3f50-119d-4494-8dcc-9b2affb6e895")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 147.32 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 274.32 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1b32f1f-0761-4113-811e-604233e424f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4964,6 +4920,50 @@
 		(uuid "f9620d9a-9c58-406c-8cc6-2120abdb3a1e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 181.61 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 274.32 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f971aea2-986a-4c2e-9732-fd376970d04c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 274.32 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fabbdce8-4c6d-4bf8-b664-c463e50c26ef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5192,6 +5192,228 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:436500220")
+		(at 270.51 209.55 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "05c88df2-0eb0-4ecb-a4d4-15d6a21f8c57")
+		(property "Reference" "PWR12"
+			(at 268.732 209.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "436500220"
+			(at 266.7 209.296 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
+			(at 270.51 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
+			(at 272.796 209.423 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0436500225"
+			(at 270.51 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C122425"
+			(at 270.51 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MOLEX"
+			(at 270.51 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1e00c91-4f45-458c-8654-503c6fb4781b")
+			(alternate "Power In +")
+		)
+		(pin "2"
+			(uuid "a57b6a28-cf4f-4c71-91bc-5b0353685f0f")
+			(alternate "Power In -")
+		)
+		(pin "3"
+			(uuid "b40afdac-7714-4e6c-bfc9-af6710e70b2e")
+		)
+		(pin "4"
+			(uuid "25a61c84-c95e-4a87-aaf0-cd5501e6df80")
+		)
+		(instances
+			(project "SMORES_deep_sensor_pcb"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
+					(reference "PWR12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:436500220")
+		(at 270.51 142.24 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "078af6c6-0c41-403a-9f83-e84524dec7ae")
+		(property "Reference" "PWR8"
+			(at 268.732 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "436500220"
+			(at 266.7 141.986 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
+			(at 270.51 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
+			(at 272.796 142.113 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0436500225"
+			(at 270.51 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C122425"
+			(at 270.51 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MOLEX"
+			(at 270.51 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "455795c6-d2bd-4ded-9996-5ef85c743765")
+			(alternate "Power In +")
+		)
+		(pin "2"
+			(uuid "3e60caf8-1913-4701-86da-7a8f0e358c99")
+			(alternate "Power In -")
+		)
+		(pin "3"
+			(uuid "77629a4d-281a-424a-91e1-fbf7a0f5b14a")
+		)
+		(pin "4"
+			(uuid "c0889e5f-8266-4c02-9545-38cb7de5ed02")
+		)
+		(instances
+			(project "SMORES_deep_sensor_pcb"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
+					(reference "PWR8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:436500220")
 		(at 261.62 62.23 0)
 		(unit 1)
 		(body_style 1)
@@ -5408,6 +5630,117 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:436500220")
+		(at 270.51 162.56 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "1bba6fdd-e1ea-4cd8-a211-ce9a65c72e36")
+		(property "Reference" "PWR9"
+			(at 268.732 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "436500220"
+			(at 266.7 162.306 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
+			(at 270.51 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
+			(at 272.796 162.433 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0436500225"
+			(at 270.51 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C122425"
+			(at 270.51 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MOLEX"
+			(at 270.51 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e25812f-8ff0-421c-bf03-1317bbf33d69")
+			(alternate "Power In +")
+		)
+		(pin "2"
+			(uuid "4d3c9c76-88a9-4b57-8957-835d26ddf51b")
+			(alternate "Power In -")
+		)
+		(pin "3"
+			(uuid "dd251c7b-3612-479e-a53b-552f17d79f36")
+		)
+		(pin "4"
+			(uuid "a65ac680-c2e2-4c5a-9bdc-430c1e781dfc")
+		)
+		(instances
+			(project "SMORES_deep_sensor_pcb"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
+					(reference "PWR9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:436500220")
 		(at 261.62 76.2 0)
 		(unit 1)
 		(body_style 1)
@@ -5516,7 +5849,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:436500220")
-		(at 270.51 142.24 0)
+		(at 270.51 95.25 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5525,9 +5858,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "2a6bebde-6196-4c0e-84cb-2e92f1649bef")
-		(property "Reference" "PWR8"
-			(at 268.732 142.24 90)
+		(uuid "28e00a2e-aaa9-4b7d-8ab1-21583d00736f")
+		(property "Reference" "PWR5"
+			(at 268.732 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5537,7 +5870,7 @@
 			)
 		)
 		(property "Value" "436500220"
-			(at 266.7 141.986 90)
+			(at 266.7 94.996 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5548,7 +5881,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 152.4 0)
+			(at 270.51 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5559,7 +5892,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 142.113 0)
+			(at 272.796 95.123 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5570,7 +5903,7 @@
 			)
 		)
 		(property "Description" "0436500225"
-			(at 270.51 142.24 0)
+			(at 270.51 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5581,7 +5914,7 @@
 			)
 		)
 		(property "LCSC" "C122425"
-			(at 270.51 142.24 0)
+			(at 270.51 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5592,7 +5925,7 @@
 			)
 		)
 		(property "Manufacturer" "MOLEX"
-			(at 270.51 142.24 0)
+			(at 270.51 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5603,130 +5936,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "a3bd79df-368d-4a94-9c86-c5b7b8243e46")
+			(uuid "f5404ef6-2a73-43d9-9983-33fdb2d4d3cb")
+			(alternate "Power In +")
 		)
 		(pin "2"
-			(uuid "0f161663-f354-4a25-9353-adacb438d046")
+			(uuid "23298609-2b5d-4633-b564-4fe4b0e05193")
+			(alternate "Power In -")
 		)
 		(pin "3"
-			(uuid "f9ec457e-4db9-4e23-96d7-a6ec951e3fad")
+			(uuid "cb1c684f-15d0-4b53-9d75-3acb58071408")
 		)
 		(pin "4"
-			(uuid "dcd7e337-6bc4-4e7b-ad1f-45e5cda9a694")
+			(uuid "c4823011-7c0d-4325-b831-a6dbf6431bc7")
 		)
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lcsc_imported:436500220")
-		(at 270.51 195.58 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "2be0171a-e1c3-48b5-8c2d-b4ac9476037f")
-		(property "Reference" "PWR11"
-			(at 268.732 195.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "436500220"
-			(at 266.7 195.326 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 195.453 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0436500225"
-			(at 270.51 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C122425"
-			(at 270.51 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MOLEX"
-			(at 270.51 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "36d2f938-39c7-4283-99d4-0517ed4fe8ea")
-		)
-		(pin "2"
-			(uuid "dbc34d90-9a18-4d78-bb0c-21a84712b198")
-		)
-		(pin "3"
-			(uuid "65271b21-bfc3-4adb-9949-fe949a78d190")
-		)
-		(pin "4"
-			(uuid "e48ca4ff-ac37-421a-b518-fb45aa9f2f95")
-		)
-		(instances
-			(project "SMORES_deep_sensor_pcb"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR11")
+					(reference "PWR5")
 					(unit 1)
 				)
 			)
@@ -5822,9 +6048,11 @@
 		)
 		(pin "1"
 			(uuid "da862cd2-a916-4ffc-8492-e89f600acbe7")
+			(alternate "Power In +")
 		)
 		(pin "2"
 			(uuid "34444038-93cb-41be-abd7-005c53fc4072")
+			(alternate "Power In -")
 		)
 		(pin "3"
 			(uuid "63f2e84b-e687-4e11-a304-58ddd75fd917")
@@ -5843,7 +6071,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:436500220")
-		(at 270.51 209.55 0)
+		(at 270.51 109.22 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5852,9 +6080,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "435e9a26-b336-4070-82b3-2923e485172c")
-		(property "Reference" "PWR12"
-			(at 268.732 209.55 90)
+		(uuid "3f7153ec-2f4b-4902-bc5d-dda941d41cb4")
+		(property "Reference" "PWR6"
+			(at 268.732 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5864,7 +6092,7 @@
 			)
 		)
 		(property "Value" "436500220"
-			(at 266.7 209.296 90)
+			(at 266.7 108.966 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5875,7 +6103,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 219.71 0)
+			(at 270.51 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5886,7 +6114,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 209.423 0)
+			(at 272.796 109.093 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5897,7 +6125,7 @@
 			)
 		)
 		(property "Description" "0436500225"
-			(at 270.51 209.55 0)
+			(at 270.51 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5908,7 +6136,7 @@
 			)
 		)
 		(property "LCSC" "C122425"
-			(at 270.51 209.55 0)
+			(at 270.51 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5919,7 +6147,7 @@
 			)
 		)
 		(property "Manufacturer" "MOLEX"
-			(at 270.51 209.55 0)
+			(at 270.51 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5930,21 +6158,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "7088e9df-1806-42fa-9412-917eb40d2697")
+			(uuid "1f824cfe-6497-4ca4-b340-20d80ed4cd0e")
+			(alternate "Power In +")
 		)
 		(pin "2"
-			(uuid "95b0dfe4-f73a-4658-8037-64a369c3a443")
+			(uuid "bbe2c472-12c1-496f-b424-663fe6baddbf")
+			(alternate "Power In -")
 		)
 		(pin "3"
-			(uuid "3fb69773-3d86-4bea-9560-7f845a43e55e")
+			(uuid "b7aea76a-dc48-4540-ac9b-16aa7fe117f4")
 		)
 		(pin "4"
-			(uuid "1b7bccb9-411b-4750-8f73-f573fbd72054")
+			(uuid "d1043dda-3650-40ae-8cca-1925e454052b")
 		)
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR12")
+					(reference "PWR6")
 					(unit 1)
 				)
 			)
@@ -6177,7 +6407,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "67969235-4f12-4197-85d4-dbf173350a7b")
+		(uuid "5870c998-788d-493b-88f1-408c1698301e")
 		(property "Reference" "PWR4"
 			(at 268.732 76.2 90)
 			(show_name no)
@@ -6255,21 +6485,134 @@
 			)
 		)
 		(pin "1"
-			(uuid "2d527d32-a071-49fd-96b6-d40b2da42f7c")
+			(uuid "d5798e4b-30eb-4bbc-a0d4-d6b61037f4a2")
+			(alternate "Power In +")
 		)
 		(pin "2"
-			(uuid "5a946670-6baa-40fa-8dbf-4fbfe66fd63c")
+			(uuid "fe751383-2708-4a1e-bf45-5eb5a763976f")
+			(alternate "Power In -")
 		)
 		(pin "3"
-			(uuid "de98b83b-2dce-483a-b8e4-cdca6d353166")
+			(uuid "f68ed649-b93b-4709-bc7d-f4681c1211d8")
 		)
 		(pin "4"
-			(uuid "99d32fe3-7b89-4388-98be-212066b7ace6")
+			(uuid "61333f8e-66d1-4932-a7ed-f213ee336adc")
 		)
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
 					(reference "PWR4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:436500220")
+		(at 270.51 62.23 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "66741701-1225-4672-8a7d-aca3046cf982")
+		(property "Reference" "PWR3"
+			(at 268.732 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "436500220"
+			(at 266.7 61.976 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
+			(at 270.51 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
+			(at 272.796 62.103 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0436500225"
+			(at 270.51 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C122425"
+			(at 270.51 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MOLEX"
+			(at 270.51 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38c2342e-ec8c-41a1-80cc-ad1058e01242")
+			(alternate "Power In +")
+		)
+		(pin "2"
+			(uuid "039c8b7d-1fa8-4ce1-b7ff-481e3dd2d5c1")
+			(alternate "Power In -")
+		)
+		(pin "3"
+			(uuid "33db71b8-e041-45eb-ad1b-4c17e6e6774c")
+		)
+		(pin "4"
+			(uuid "a2182fd4-c3f2-4a2e-88e7-3cfb191fa56e")
+		)
+		(instances
+			(project "SMORES_deep_sensor_pcb"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
+					(reference "PWR3")
 					(unit 1)
 				)
 			)
@@ -6378,115 +6721,6 @@
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
 					(reference "CN13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lcsc_imported:436500220")
-		(at 270.51 95.25 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "7ff3513f-e491-4b4f-b98b-ffa999f543bf")
-		(property "Reference" "PWR5"
-			(at 268.732 95.25 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "436500220"
-			(at 266.7 94.996 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 95.123 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0436500225"
-			(at 270.51 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C122425"
-			(at 270.51 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MOLEX"
-			(at 270.51 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea6977ef-2293-433f-b815-f396fc91ab33")
-		)
-		(pin "2"
-			(uuid "afdc8910-2e25-4290-a722-e4a0dc904c5a")
-		)
-		(pin "3"
-			(uuid "abddbcdd-6702-485f-a202-895e0468cbc4")
-		)
-		(pin "4"
-			(uuid "c69b1516-d880-4eed-8892-08527653b951")
-		)
-		(instances
-			(project "SMORES_deep_sensor_pcb"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR5")
 					(unit 1)
 				)
 			)
@@ -6710,7 +6944,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:436500220")
-		(at 270.51 62.23 0)
+		(at 270.51 276.86 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6719,9 +6953,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "989f285b-b478-4877-82ca-ba3e7825e614")
-		(property "Reference" "PWR3"
-			(at 268.732 62.23 90)
+		(uuid "93c99728-a286-405d-ab16-d58b6075f8be")
+		(property "Reference" "PWR16"
+			(at 268.732 276.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6731,7 +6965,7 @@
 			)
 		)
 		(property "Value" "436500220"
-			(at 266.7 61.976 90)
+			(at 266.7 276.606 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6742,7 +6976,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 72.39 0)
+			(at 270.51 287.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6753,7 +6987,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 62.103 0)
+			(at 272.796 276.733 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6764,7 +6998,7 @@
 			)
 		)
 		(property "Description" "0436500225"
-			(at 270.51 62.23 0)
+			(at 270.51 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6775,7 +7009,7 @@
 			)
 		)
 		(property "LCSC" "C122425"
-			(at 270.51 62.23 0)
+			(at 270.51 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6786,7 +7020,7 @@
 			)
 		)
 		(property "Manufacturer" "MOLEX"
-			(at 270.51 62.23 0)
+			(at 270.51 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6797,130 +7031,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "ee489f7a-750d-4862-829f-cc7d4d2269e4")
+			(uuid "6da539f7-81a7-4677-925d-0ca88659d071")
+			(alternate "Power In +")
 		)
 		(pin "2"
-			(uuid "090a519c-3cf2-4178-be54-a5a19d300fb3")
+			(uuid "7bc4fdda-7762-4e04-b67e-5cbd61bbe2f4")
+			(alternate "Power In -")
 		)
 		(pin "3"
-			(uuid "740fa6cb-4887-428c-b9dd-ffc7c22f51bc")
+			(uuid "95863e27-74da-4835-9f7a-f0f7d373fdc6")
 		)
 		(pin "4"
-			(uuid "53b0eabb-6c67-47f3-a926-c45f5557b988")
+			(uuid "22415443-af7c-4d9c-ad5c-0f90c79ec0ac")
 		)
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lcsc_imported:436500220")
-		(at 270.51 128.27 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "a899a94b-f638-4fb1-884d-cec0369e1140")
-		(property "Reference" "PWR7"
-			(at 268.732 128.27 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "436500220"
-			(at 266.7 128.016 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 128.143 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0436500225"
-			(at 270.51 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C122425"
-			(at 270.51 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MOLEX"
-			(at 270.51 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "da041c3c-c7e3-4763-bac2-86d39b62dfba")
-		)
-		(pin "2"
-			(uuid "15067c76-f0ce-4ff1-a7d5-efb01a1e8f85")
-		)
-		(pin "3"
-			(uuid "9e613c9e-abbf-4eeb-ae54-71fc58eba287")
-		)
-		(pin "4"
-			(uuid "991e0eea-8336-4f22-a0ea-15bd945c30a7")
-		)
-		(instances
-			(project "SMORES_deep_sensor_pcb"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR7")
+					(reference "PWR16")
 					(unit 1)
 				)
 			)
@@ -6937,7 +7064,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "af700d6f-ab8f-4a56-a19a-3d1f7f45ea19")
+		(uuid "a36d762b-1315-4f98-8881-77a024902237")
 		(property "Reference" "PWR10"
 			(at 268.732 176.53 90)
 			(show_name no)
@@ -7015,21 +7142,134 @@
 			)
 		)
 		(pin "1"
-			(uuid "8c5f4ea5-8473-4a78-9db6-7a4c36347a77")
+			(uuid "1af5e295-f93a-4211-a855-3f79a8d9828b")
+			(alternate "Power In +")
 		)
 		(pin "2"
-			(uuid "946ca8af-7cfd-4545-8017-f66374a8a192")
+			(uuid "65d74526-9202-4992-9105-7546a1fd0ddf")
+			(alternate "Power In -")
 		)
 		(pin "3"
-			(uuid "858525a2-3b5f-45da-9255-a52a5c5f07d0")
+			(uuid "6f46a7fa-41ed-4eed-9cf1-e7ddeea9c355")
 		)
 		(pin "4"
-			(uuid "65c1fc61-2282-4f20-b3be-62fa484c4748")
+			(uuid "4a108cc7-6baf-4fd0-824b-7b2a1282056e")
 		)
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
 					(reference "PWR10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:436500220")
+		(at 270.51 229.87 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b57f5067-050d-44a7-8d42-f6b74f89e651")
+		(property "Reference" "PWR13"
+			(at 268.732 229.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "436500220"
+			(at 266.7 229.616 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
+			(at 270.51 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
+			(at 272.796 229.743 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0436500225"
+			(at 270.51 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C122425"
+			(at 270.51 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MOLEX"
+			(at 270.51 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0000dcf9-f335-4407-83bf-bbd8d24a975a")
+			(alternate "Power In +")
+		)
+		(pin "2"
+			(uuid "b76b0541-dcdf-4814-924a-c50e216799d0")
+			(alternate "Power In -")
+		)
+		(pin "3"
+			(uuid "7fcf1fe9-7e39-40e5-b993-42a4ab4ebc3b")
+		)
+		(pin "4"
+			(uuid "bd9641f0-3703-4da3-98e8-284b4cca2ce0")
+		)
+		(instances
+			(project "SMORES_deep_sensor_pcb"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
+					(reference "PWR13")
 					(unit 1)
 				)
 			)
@@ -7256,7 +7496,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:436500220")
-		(at 270.51 109.22 0)
+		(at 270.51 128.27 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7265,9 +7505,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "cd0ea115-32f2-4e55-8d65-fc24846a6e95")
-		(property "Reference" "PWR6"
-			(at 268.732 109.22 90)
+		(uuid "d30f2a15-f8e0-41f4-a961-c773eb7d9215")
+		(property "Reference" "PWR7"
+			(at 268.732 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7277,7 +7517,7 @@
 			)
 		)
 		(property "Value" "436500220"
-			(at 266.7 108.966 90)
+			(at 266.7 128.016 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7288,7 +7528,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 119.38 0)
+			(at 270.51 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7299,7 +7539,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 109.093 0)
+			(at 272.796 128.143 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7310,7 +7550,7 @@
 			)
 		)
 		(property "Description" "0436500225"
-			(at 270.51 109.22 0)
+			(at 270.51 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7321,7 +7561,7 @@
 			)
 		)
 		(property "LCSC" "C122425"
-			(at 270.51 109.22 0)
+			(at 270.51 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7332,7 +7572,7 @@
 			)
 		)
 		(property "Manufacturer" "MOLEX"
-			(at 270.51 109.22 0)
+			(at 270.51 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7343,130 +7583,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "45efe6b8-888b-49b6-9a6f-597a8b742952")
+			(uuid "75c7c37c-4a75-4eef-8889-59001b340f6f")
+			(alternate "Power In +")
 		)
 		(pin "2"
-			(uuid "593eaea3-1bc3-4fe1-a6c6-f6b91919eaa1")
+			(uuid "74470d3b-4f5f-4f03-910a-10bd2de654ca")
+			(alternate "Power In -")
 		)
 		(pin "3"
-			(uuid "27ffaaae-720e-45c8-a6b1-ae46227b4a6f")
+			(uuid "1258e5fe-cb43-4090-ad1e-e758f19aa70d")
 		)
 		(pin "4"
-			(uuid "6673c61d-4bff-4536-bc23-52e4b4aec941")
+			(uuid "b701e5a7-6e8d-4dc6-aa6b-2632ad71892e")
 		)
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lcsc_imported:436500220")
-		(at 270.51 276.86 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "d9ca105e-4a0e-41ed-87f2-2cbd71472821")
-		(property "Reference" "PWR16"
-			(at 268.732 276.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "436500220"
-			(at 266.7 276.606 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 287.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 276.733 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0436500225"
-			(at 270.51 276.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C122425"
-			(at 270.51 276.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MOLEX"
-			(at 270.51 276.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a08405e-1e10-4598-9e9b-46f681da29ec")
-		)
-		(pin "2"
-			(uuid "3e53dd88-77fe-452a-8382-7d338cdab8ba")
-		)
-		(pin "3"
-			(uuid "baec418a-2b7c-4201-b30b-db27716823ee")
-		)
-		(pin "4"
-			(uuid "e592a197-7f2a-4939-b4de-3ec821d0ef3c")
-		)
-		(instances
-			(project "SMORES_deep_sensor_pcb"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR16")
+					(reference "PWR7")
 					(unit 1)
 				)
 			)
@@ -7483,7 +7616,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "e19cabc9-3e51-4d7b-a717-97826608d810")
+		(uuid "d5c30f7e-2086-434c-8224-32b02a2137b4")
 		(property "Reference" "PWR15"
 			(at 268.732 262.89 90)
 			(show_name no)
@@ -7561,21 +7694,134 @@
 			)
 		)
 		(pin "1"
-			(uuid "2fb90558-5cfd-4a50-8bd6-547fe4c532b7")
+			(uuid "6e729098-95f0-4302-9bdb-beac52d0b96e")
+			(alternate "Power In +")
 		)
 		(pin "2"
-			(uuid "8782615b-6ca9-4826-a5f7-f6478fb0d7b0")
+			(uuid "dd3e05dd-801a-462b-9872-e7f8d381cfbe")
+			(alternate "Power In -")
 		)
 		(pin "3"
-			(uuid "7b08d66d-7e09-479c-a28b-658db2f8b150")
+			(uuid "6c1ddd45-97c8-4e20-ad19-641af234b843")
 		)
 		(pin "4"
-			(uuid "6969ebf6-2ceb-4675-b59e-811891fc6fd6")
+			(uuid "4f646046-3770-477a-9ff8-778a7a157dfd")
 		)
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
 					(reference "PWR15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:436500220")
+		(at 270.51 195.58 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "e3ccde03-6a19-4b4e-9b54-8ebd462b725c")
+		(property "Reference" "PWR11"
+			(at 268.732 195.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "436500220"
+			(at 266.7 195.326 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
+			(at 270.51 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
+			(at 272.796 195.453 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0436500225"
+			(at 270.51 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C122425"
+			(at 270.51 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MOLEX"
+			(at 270.51 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9bd817a-0a17-44e7-9ba0-9cc7862f6c16")
+			(alternate "Power In +")
+		)
+		(pin "2"
+			(uuid "287b7890-a300-4cd6-8137-8db8b54d0e73")
+			(alternate "Power In -")
+		)
+		(pin "3"
+			(uuid "79337629-1ad2-4ae2-a18b-3d5e6740aaab")
+		)
+		(pin "4"
+			(uuid "bec0c63e-174e-46b7-ac94-12371701e6b6")
+		)
+		(instances
+			(project "SMORES_deep_sensor_pcb"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
+					(reference "PWR11")
 					(unit 1)
 				)
 			)
@@ -7684,224 +7930,6 @@
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
 					(reference "CN2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lcsc_imported:436500220")
-		(at 270.51 229.87 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "eb401691-62e7-4025-8ded-1857e36095a9")
-		(property "Reference" "PWR13"
-			(at 268.732 229.87 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "436500220"
-			(at 266.7 229.616 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 240.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 229.743 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0436500225"
-			(at 270.51 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C122425"
-			(at 270.51 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MOLEX"
-			(at 270.51 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b58ce1a5-b147-4a31-b9e8-7b6557315895")
-		)
-		(pin "2"
-			(uuid "9c32f090-db55-48c9-9d8a-2a14c002ddf7")
-		)
-		(pin "3"
-			(uuid "e67aa3a5-6ff6-4a99-8949-e24e08efe047")
-		)
-		(pin "4"
-			(uuid "396672df-2dc2-40ef-82ce-5a6097cee8ea")
-		)
-		(instances
-			(project "SMORES_deep_sensor_pcb"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lcsc_imported:436500220")
-		(at 270.51 162.56 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "ecd93141-f576-4117-9fc1-d57ad6a030e1")
-		(property "Reference" "PWR9"
-			(at 268.732 162.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "436500220"
-			(at 266.7 162.306 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 162.433 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0436500225"
-			(at 270.51 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C122425"
-			(at 270.51 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MOLEX"
-			(at 270.51 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ef8c29a-28db-4c5c-bfbf-a1a8bf61e2c4")
-		)
-		(pin "2"
-			(uuid "55310e97-0ebb-40da-b762-8a95059df7a8")
-		)
-		(pin "3"
-			(uuid "6b6e48ed-1364-4068-a9f0-6f5f75c7b809")
-		)
-		(pin "4"
-			(uuid "9f035e19-465b-446c-bffa-35e5686cf75c")
-		)
-		(instances
-			(project "SMORES_deep_sensor_pcb"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR9")
 					(unit 1)
 				)
 			)
@@ -8125,6 +8153,117 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:436500220")
+		(at 270.51 243.84 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "f7b84b30-e5d3-47ce-9cf0-252eec1420ba")
+		(property "Reference" "PWR14"
+			(at 268.732 243.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "436500220"
+			(at 266.7 243.586 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
+			(at 270.51 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
+			(at 272.796 243.713 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0436500225"
+			(at 270.51 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C122425"
+			(at 270.51 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MOLEX"
+			(at 270.51 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea81c6ad-f85e-4ffb-baeb-a478e4b3abde")
+			(alternate "Power In +")
+		)
+		(pin "2"
+			(uuid "7e09d95e-0f4a-41b0-9c88-e9b64d04ac75")
+			(alternate "Power In -")
+		)
+		(pin "3"
+			(uuid "b3551089-af50-482a-8b3d-6177adb1f8d0")
+		)
+		(pin "4"
+			(uuid "68becdd0-4093-4534-9b0e-70b92a4c15bf")
+		)
+		(instances
+			(project "SMORES_deep_sensor_pcb"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
+					(reference "PWR14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:436500220")
 		(at 261.62 262.89 0)
 		(unit 1)
 		(body_style 1)
@@ -8226,115 +8365,6 @@
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
 					(reference "CN15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lcsc_imported:436500220")
-		(at 270.51 243.84 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "fadb3f25-aaac-4724-9f32-5419bc89d931")
-		(property "Reference" "PWR14"
-			(at 268.732 243.84 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "436500220"
-			(at 266.7 243.586 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C563845_CONN-TH_2P-P3_00_0436500218"
-			(at 270.51 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2406281543_MOLEX-436500225_C122425.pdf"
-			(at 272.796 243.713 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0436500225"
-			(at 270.51 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C122425"
-			(at 270.51 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MOLEX"
-			(at 270.51 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "04aaddb8-3253-4cfe-b6b7-2c1b77ed70e3")
-		)
-		(pin "2"
-			(uuid "58b38dfc-7b4a-4016-aba6-a8c3fe6f8f99")
-		)
-		(pin "3"
-			(uuid "f98200ad-62c6-44ea-be48-f87a2d6c7146")
-		)
-		(pin "4"
-			(uuid "0cdc2623-f488-4d66-b8c4-a0f6c0dfe83d")
-		)
-		(instances
-			(project "SMORES_deep_sensor_pcb"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f"
-					(reference "PWR14")
 					(unit 1)
 				)
 			)

@@ -834,7 +834,7 @@
 					(type background)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -12.7 13.97 0)
 				(length 5.08)
 				(name "VCCA"
@@ -852,7 +852,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -12.7 11.43 0)
 				(length 5.08)
 				(name "DIR"
@@ -870,7 +870,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -12.7 8.89 0)
 				(length 5.08)
 				(name "A1"
@@ -887,8 +887,9 @@
 						)
 					)
 				)
+				(alternate "out" output line)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -12.7 6.35 0)
 				(length 5.08)
 				(name "A2"
@@ -905,8 +906,9 @@
 						)
 					)
 				)
+				(alternate "out" output line)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -12.7 3.81 0)
 				(length 5.08)
 				(name "A3"
@@ -923,8 +925,9 @@
 						)
 					)
 				)
+				(alternate "out" output line)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -12.7 1.27 0)
 				(length 5.08)
 				(name "A4"
@@ -941,8 +944,9 @@
 						)
 					)
 				)
+				(alternate "out" output line)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -12.7 -1.27 0)
 				(length 5.08)
 				(name "A5"
@@ -959,8 +963,9 @@
 						)
 					)
 				)
+				(alternate "out" output line)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -12.7 -3.81 0)
 				(length 5.08)
 				(name "A6"
@@ -977,8 +982,9 @@
 						)
 					)
 				)
+				(alternate "out" output line)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -12.7 -6.35 0)
 				(length 5.08)
 				(name "A7"
@@ -995,8 +1001,9 @@
 						)
 					)
 				)
+				(alternate "out" output line)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -12.7 -8.89 0)
 				(length 5.08)
 				(name "A8"
@@ -1013,8 +1020,9 @@
 						)
 					)
 				)
+				(alternate "out" output line)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -12.7 -11.43 0)
 				(length 5.08)
 				(name "GND"
@@ -1032,7 +1040,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -12.7 -13.97 0)
 				(length 5.08)
 				(name "GND"
@@ -1050,7 +1058,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 12.7 -13.97 180)
 				(length 5.08)
 				(name "GND"
@@ -1068,7 +1076,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 12.7 -11.43 180)
 				(length 5.08)
 				(name "B8"
@@ -1085,8 +1093,9 @@
 						)
 					)
 				)
+				(alternate "in" input line)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 12.7 -8.89 180)
 				(length 5.08)
 				(name "B7"
@@ -1103,8 +1112,9 @@
 						)
 					)
 				)
+				(alternate "in" input line)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 12.7 -6.35 180)
 				(length 5.08)
 				(name "B6"
@@ -1121,8 +1131,9 @@
 						)
 					)
 				)
+				(alternate "in" input line)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 12.7 -3.81 180)
 				(length 5.08)
 				(name "B5"
@@ -1139,8 +1150,9 @@
 						)
 					)
 				)
+				(alternate "in" input line)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 12.7 -1.27 180)
 				(length 5.08)
 				(name "B4"
@@ -1157,8 +1169,9 @@
 						)
 					)
 				)
+				(alternate "in" input line)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 12.7 1.27 180)
 				(length 5.08)
 				(name "B3"
@@ -1175,8 +1188,9 @@
 						)
 					)
 				)
+				(alternate "in" input line)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 12.7 3.81 180)
 				(length 5.08)
 				(name "B2"
@@ -1193,8 +1207,9 @@
 						)
 					)
 				)
+				(alternate "in" input line)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 12.7 6.35 180)
 				(length 5.08)
 				(name "B1"
@@ -1211,8 +1226,9 @@
 						)
 					)
 				)
+				(alternate "in" input line)
 			)
-			(pin unspecified line
+			(pin input inverted
 				(at 12.7 8.89 180)
 				(length 5.08)
 				(name "OE#"
@@ -1230,7 +1246,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 12.7 11.43 180)
 				(length 5.08)
 				(name "VCCB"
@@ -1248,7 +1264,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 12.7 13.97 180)
 				(length 5.08)
 				(name "VCCB"
@@ -1276,7 +1292,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 1.27 0)
+			(at -1.27 11.176 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1286,7 +1302,7 @@
 			)
 		)
 		(property "Value" "TMUX4052BQBR"
-			(at 0 -2.54 0)
+			(at -1.27 -0.254 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1296,7 +1312,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C22392788_DQFN-16_L3_5-W2_5-P0_50-BL-EP"
-			(at 0 -10.16 0)
+			(at 0.254 -14.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1318,7 +1334,7 @@
 			)
 		)
 		(property "Description" "TMUX4052BQBR"
-			(at 0 0 0)
+			(at 0 0 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1329,7 +1345,7 @@
 			)
 		)
 		(property "LCSC" "C22392788"
-			(at 0 0 0)
+			(at 0 0 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1340,7 +1356,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 0 0 0)
+			(at 0 0 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1373,7 +1389,7 @@
 					(type background)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 7.62 0)
 				(length 2.54)
 				(name "S0B"
@@ -1391,7 +1407,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 5.08 0)
 				(length 2.54)
 				(name "S2B"
@@ -1409,7 +1425,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at -10.16 2.54 0)
 				(length 2.54)
 				(name "DB"
@@ -1427,7 +1443,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 0 0)
 				(length 2.54)
 				(name "S3B"
@@ -1445,7 +1461,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 -2.54 0)
 				(length 2.54)
 				(name "S1B"
@@ -1463,7 +1479,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 -5.08 0)
 				(length 2.54)
 				(name "EN#"
@@ -1481,7 +1497,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -10.16 -7.62 0)
 				(length 2.54)
 				(name "VSS"
@@ -1499,7 +1515,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -10.16 -10.16 0)
 				(length 2.54)
 				(name "GND"
@@ -1517,7 +1533,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 7.62 -10.16 180)
 				(length 2.54)
 				(name "A1"
@@ -1535,7 +1551,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 7.62 -7.62 180)
 				(length 2.54)
 				(name "A0"
@@ -1553,7 +1569,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 7.62 -5.08 180)
 				(length 2.54)
 				(name "S3A"
@@ -1571,7 +1587,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 7.62 -2.54 180)
 				(length 2.54)
 				(name "S0A"
@@ -1589,7 +1605,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 7.62 0 180)
 				(length 2.54)
 				(name "DA"
@@ -1607,7 +1623,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 7.62 2.54 180)
 				(length 2.54)
 				(name "S1A"
@@ -1625,7 +1641,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 7.62 5.08 180)
 				(length 2.54)
 				(name "S2A"
@@ -1643,7 +1659,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 7.62 7.62 180)
 				(length 2.54)
 				(name "VDD"
@@ -1661,7 +1677,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 7.62 10.16 180)
 				(length 2.54)
 				(name "EP"
