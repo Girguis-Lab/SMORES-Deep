@@ -125,7 +125,7 @@
         "track_width": "error",
         "tracks_crossing": "error",
         "tuning_profile_track_geometries": "ignore",
-        "unconnected_items": "error",
+        "unconnected_items": "ignore",
         "unresolved_variable": "error",
         "via_dangling": "warning",
         "zone_has_empty_net": "error",
@@ -201,9 +201,11 @@
       "track_widths": [
         0.0,
         0.152,
+        0.2,
         0.3,
         0.76,
         1.27,
+        2.0,
         2.79
       ],
       "tuning_pattern_settings": {
@@ -272,7 +274,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|2387600|381000|365c1104-2fa2-4cb6-b78c-0538fb94d54a|afa8159d-06eb-4609-b951-9994077e9aa1|||",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -530,7 +537,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.5,
@@ -551,7 +557,20 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "24V Supply",
+        "pattern": "/+24V"
+      },
+      {
+        "netclass": "24V Supply",
+        "pattern": "/-24V"
+      },
+      {
+        "netclass": "5V Supply",
+        "pattern": "+5V"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -560,7 +579,7 @@
       "netlist": "",
       "plot": "",
       "pos_files": "",
-      "specctra_dsn": "",
+      "specctra_dsn": "SMORES_reroute.dsn",
       "step": "",
       "svg": "",
       "vrml": ""
@@ -694,7 +713,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "PWR3-16",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

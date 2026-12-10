@@ -1047,7 +1047,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_01005_0402Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 125.73 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -1080,7 +1080,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C14663"
 			(at 125.73 67.31 0)
 			(hide yes)
 			(show_name no)

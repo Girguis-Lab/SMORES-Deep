@@ -1351,16 +1351,8 @@
 		(uuid "c94714a4-8f83-48c3-b278-2ad9d72cdd5e")
 	)
 	(no_connect
-		(at 71.12 78.74)
-		(uuid "cac20471-e273-41c0-bf8d-21a04eeb76f3")
-	)
-	(no_connect
 		(at 213.36 76.2)
 		(uuid "d6c545ac-c07a-4843-b105-0a03ba245909")
-	)
-	(no_connect
-		(at 71.12 76.2)
-		(uuid "fdf75a75-5c84-48df-be65-84deeb02666b")
 	)
 	(wire
 		(pts
@@ -2380,28 +2372,6 @@
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 104.14 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0933acd7-b6b1-4917-bad3-6a41e898fb47")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 104.14 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
 		(at 180.34 71.12 180)
 		(effects
 			(font
@@ -2862,6 +2832,28 @@
 			)
 		)
 	)
+	(global_label "ENABLE_24V_PWR_OUT"
+		(shape input)
+		(at 104.14 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "49a317d5-3361-4b07-aa6c-678b3ad2a4ae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 104.14 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "UART2_RX_5V"
 		(shape passive)
 		(at 99.06 261.62 0)
@@ -3060,6 +3052,28 @@
 			)
 		)
 	)
+	(global_label "ENABLE_OPTODE_PWR"
+		(shape input)
+		(at 104.14 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5d6f5f46-2390-4084-8651-60453b6e30fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 104.14 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "UART3_RX_5V"
 		(shape output)
 		(at 134.62 213.36 180)
@@ -3226,28 +3240,6 @@
 		(uuid "70e5c05d-e266-4a8c-90bc-c01e5e34290e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 99.06 312.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 104.14 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7635f22d-d5ec-4a94-9292-b3b5bcfa7d04")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 104.14 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3918,6 +3910,28 @@
 			)
 		)
 	)
+	(global_label "ENABLE_OPTODE_PWR_5V"
+		(shape output)
+		(at 71.12 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c056203b-20f4-4be3-90c8-50205af6b729")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.12 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape passive)
 		(at 63.5 83.82 180)
@@ -4314,6 +4328,28 @@
 			)
 		)
 	)
+	(global_label "ENABLE_24V_PWR_OUT_5V"
+		(shape output)
+		(at 71.12 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f3fd9548-f169-4b63-8069-1ec11ccb1c56")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "UART4_TX_5V"
 		(shape input)
 		(at 226.06 187.96 180)
@@ -4574,7 +4610,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22e2025e-0b6e-4fda-a51d-a49741844f79")
-		(property "Reference" "R6"
+		(property "Reference" "R11"
 			(at 103.5 278.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4647,7 +4683,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R6")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -4743,7 +4779,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "301d3452-83bc-4a54-b6ad-b2eaaba9c58b")
-		(property "Reference" "R1"
+		(property "Reference" "R6"
 			(at 50.16 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4816,7 +4852,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R1")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -4833,7 +4869,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3720cfd3-19a4-45c7-9e19-54dc21715369")
-		(property "Reference" "R9"
+		(property "Reference" "R14"
 			(at 156.84 278.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4906,7 +4942,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R9")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -4923,7 +4959,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f692098-6f15-460b-a71f-53bf3da701a3")
-		(property "Reference" "R2"
+		(property "Reference" "R7"
 			(at 50.16 278.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4996,7 +5032,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R2")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -5013,7 +5049,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45b7ce85-e089-4ea5-b7b9-a788094d2883")
-		(property "Reference" "R3"
+		(property "Reference" "R8"
 			(at 50.16 303.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5086,7 +5122,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R3")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -5103,7 +5139,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b3cb056-16ff-4d59-8bd0-9e5817d88cb6")
-		(property "Reference" "R5"
+		(property "Reference" "R10"
 			(at 103.5 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5176,7 +5212,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R5")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -5193,7 +5229,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c9c7536-69c5-487c-935e-2c9710f60068")
-		(property "Reference" "R7"
+		(property "Reference" "R12"
 			(at 103.5 303.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5266,7 +5302,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R7")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5305,7 +5341,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_01005_0402Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 58.42 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5338,7 +5374,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C14663"
 			(at 58.42 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5536,7 +5572,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b1a13f8-2bd7-4865-9c46-d380248aef15")
-		(property "Reference" "R10"
+		(property "Reference" "R15"
 			(at 156.84 303.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5609,7 +5645,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R10")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -5727,7 +5763,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_01005_0402Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 109.22 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5760,7 +5796,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C14663"
 			(at 109.22 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5876,7 +5912,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e91f794-eb6d-45a0-bea5-8a69c20c9d00")
-		(property "Reference" "R13"
+		(property "Reference" "R18"
 			(at 210.19 303.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5949,7 +5985,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R13")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -5966,7 +6002,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a114ce39-960a-42d3-9bc6-2abefcb23bd6")
-		(property "Reference" "R4"
+		(property "Reference" "R9"
 			(at 50.16 328.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6039,7 +6075,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R4")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -6138,7 +6174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9b40aec-7faf-4c5d-beb1-bd334f6355db")
-		(property "Reference" "R11"
+		(property "Reference" "R16"
 			(at 210.19 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6211,7 +6247,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R11")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -6250,7 +6286,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_01005_0402Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 175.26 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6283,7 +6319,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C14663"
 			(at 175.26 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6320,7 +6356,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1ea80a3-3cea-45f5-a642-b51bc4737da7")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 83.82 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6486,7 +6522,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -6503,7 +6539,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e81b105f-b1da-420a-8246-ad65454680f6")
-		(property "Reference" "R8"
+		(property "Reference" "R13"
 			(at 156.84 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6576,7 +6612,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R8")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -6672,7 +6708,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4a80d48-a967-43ac-b8c7-d7808048b4da")
-		(property "Reference" "U2"
+		(property "Reference" "U3"
 			(at 200.66 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6822,7 +6858,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "U2")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -6839,7 +6875,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7a98bc9-a8cd-44e8-a35b-4b73e992baef")
-		(property "Reference" "R12"
+		(property "Reference" "R17"
 			(at 210.19 278.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6912,7 +6948,7 @@
 		(instances
 			(project "SMORES_deep_sensor_pcb"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
-					(reference "R12")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -6951,7 +6987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_01005_0402Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 226.06 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6984,7 +7020,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C14663"
 			(at 226.06 109.22 0)
 			(hide yes)
 			(show_name no)

@@ -189,7 +189,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "lcsc_footprints:C158068_SOIC-16_L9_9-W3_9-P1_27-LS6_0-BL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -201,6 +201,17 @@
 				)
 			)
 			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/max232.pdf"
+				(at 0.254 -17.526 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "MAX232DR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -211,7 +222,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "LCSC" "C158068"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1097,7 +1108,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MAX232DR"
+			(at 77.47 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C158068"
 			(at 77.47 41.91 0)
 			(hide yes)
 			(show_name no)
