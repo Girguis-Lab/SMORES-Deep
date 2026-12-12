@@ -2033,12 +2033,12 @@
 		(uuid "91cf9df6-ca56-4f67-a2b4-d79674ebf300")
 	)
 	(no_connect
-		(at 96.52 73.66)
-		(uuid "225e5e76-318d-46cc-9d63-b95536438343")
-	)
-	(no_connect
 		(at 161.29 73.66)
 		(uuid "59374095-a574-44f4-8762-4b063edd310d")
+	)
+	(no_connect
+		(at 96.52 78.74)
+		(uuid "67de2699-95e5-4375-a3bf-d105e4359d52")
 	)
 	(no_connect
 		(at 161.29 78.74)
@@ -3028,28 +3028,6 @@
 			)
 		)
 	)
-	(global_label "UART3_TX_5V"
-		(shape output)
-		(at 242.57 74.93 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "03a29bda-f017-4812-8ea0-07794959eda4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.57 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "+3V3"
 		(shape passive)
 		(at 109.22 101.6 90)
@@ -3160,28 +3138,6 @@
 			)
 		)
 	)
-	(global_label "UART4_RX_5V"
-		(shape input)
-		(at 242.57 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0eeee5d0-43a3-4813-863d-70647d0c80d0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.57 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "+5V"
 		(shape passive)
 		(at 251.46 149.86 0)
@@ -3238,6 +3194,28 @@
 		(uuid "18690aff-099f-4bc6-9b78-da2d75492f49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 134.62 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "ENABLE_OPTODE_PWR_5V"
+		(shape output)
+		(at 96.52 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1ccc0008-9a57-4edb-b50a-a0ad51a604f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 96.52 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3348,6 +3326,72 @@
 		(uuid "2636b1ce-a055-403b-8a88-25c72d3fd4dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 194.31 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MUX_DIRECT3_TX_5V"
+		(shape output)
+		(at 242.57 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c3f4298-72c2-42b9-b02a-02c0085b3fb5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.57 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MUX_DIRECT0_TX_5V"
+		(shape output)
+		(at 242.57 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2dba16a8-cd60-403f-841a-3e4cd9de5a58")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.57 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MUX_DIRECT2_RX_5V"
+		(shape input)
+		(at 242.57 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e0c7af8-67b2-4344-b5d6-c9bbad7ec561")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.57 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3556,28 +3600,6 @@
 			)
 		)
 	)
-	(global_label "UART4_TX_5V"
-		(shape output)
-		(at 242.57 80.01 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3dec7f05-5c84-46d6-b83a-ef3a8709449c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.57 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "UART4_RX_5V"
 		(shape output)
 		(at 226.06 213.36 180)
@@ -3600,6 +3622,28 @@
 			)
 		)
 	)
+	(global_label "MUX_DIRECT2_TX_5V"
+		(shape output)
+		(at 242.57 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "47356ca6-5d3c-4161-b977-ff597be7dcec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.57 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "UART0_RX_5V"
 		(shape passive)
 		(at 45.72 261.62 0)
@@ -3612,28 +3656,6 @@
 		(uuid "47dbaa61-b6e5-44e9-93f9-21a9ab76d4f6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 45.72 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "ENABLE_24V_PWR_OUT"
-		(shape input)
-		(at 63.5 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "49a317d5-3361-4b07-aa6c-678b3ad2a4ae")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.5 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3678,6 +3700,28 @@
 		(uuid "4e6976be-009e-41c2-a752-b76cd9fb0976")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 99.06 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "ENABLE_24V_PWR_OUT"
+		(shape input)
+		(at 63.5 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "51b7c6b5-2e2b-4020-96b3-543d0e0ebf99")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3832,28 +3876,6 @@
 		(uuid "5d2e3bb5-53d7-4a61-b780-14c362b5abc4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 153.67 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "ENABLE_OPTODE_PWR"
-		(shape input)
-		(at 63.5 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5d6f5f46-2390-4084-8651-60453b6e30fc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4304,28 +4326,6 @@
 			)
 		)
 	)
-	(global_label "UART3_RX_5V"
-		(shape input)
-		(at 242.57 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "847d1700-7a71-4b84-b92e-9218c4e1e892")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.57 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "+5V"
 		(shape passive)
 		(at 152.4 246.38 0)
@@ -4338,28 +4338,6 @@
 		(uuid "8688cb75-c106-4c3d-87a5-7caa8b50bf61")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 152.4 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "UART0_TX_5V"
-		(shape output)
-		(at 242.57 64.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8a309d59-1efc-4a5b-8314-ebac8de8fee1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.57 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4414,6 +4392,28 @@
 			)
 		)
 	)
+	(global_label "ENABLE_24V_PWR_OUT_5V"
+		(shape output)
+		(at 96.52 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b2726ca-19c6-4323-8b0a-81b1f587cd6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 96.52 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "UART3_TX_5V"
 		(shape output)
 		(at 104.14 66.04 0)
@@ -4448,28 +4448,6 @@
 		(uuid "8d38ef28-8659-4e09-a397-49ad0beb7e20")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 194.31 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "UART2_RX_5V"
-		(shape input)
-		(at 242.57 67.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8eebe1c3-cc6e-40f5-b8b2-516557245124")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.57 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4546,28 +4524,6 @@
 			)
 		)
 	)
-	(global_label "UART0_RX_5V"
-		(shape input)
-		(at 242.57 62.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "986434cb-79bc-4da8-abca-1777c4d88a9c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.57 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "PI_UART2_TX"
 		(shape input)
 		(at 63.5 66.04 180)
@@ -4634,6 +4590,28 @@
 			)
 		)
 	)
+	(global_label "MUX_DIRECT3_RX_5V"
+		(shape input)
+		(at 242.57 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9cdba44a-9842-4924-a9e6-5cb1d9e933d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.57 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape passive)
 		(at 45.72 312.42 0)
@@ -4646,6 +4624,28 @@
 		(uuid "9fa78453-0c2b-4b6e-87f2-926346c50467")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 45.72 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MUX_DIRECT0_RX_5V"
+		(shape input)
+		(at 242.57 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a02a5bdf-30e5-4012-ba7a-dd963ddb86ab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.57 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4712,6 +4712,28 @@
 		(uuid "a5e18851-698d-461b-a016-5642b6e43a57")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 205.74 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "ENABLE_OPTODE_PWR"
+		(shape input)
+		(at 63.5 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a9ea80a1-3416-4886-8cb6-2cb39ef0e907")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.5 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4854,28 +4876,6 @@
 			)
 		)
 	)
-	(global_label "ENABLE_OPTODE_PWR_5V"
-		(shape output)
-		(at 96.52 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c056203b-20f4-4be3-90c8-50205af6b729")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.52 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "GND"
 		(shape passive)
 		(at 104.14 83.82 0)
@@ -4976,6 +4976,50 @@
 		(uuid "ccbc014b-d281-4a1c-9355-d6caef53e88e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 104.14 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MUX_DIRECT1_TX_5V"
+		(shape output)
+		(at 242.57 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d0ecd5af-aa09-4b2d-984c-0e064c92b46a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.57 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MUX_DIRECT1_RX_5V"
+		(shape input)
+		(at 242.57 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d241b51e-757f-4f76-acd3-b8c28091efd3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.57 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5272,28 +5316,6 @@
 			)
 		)
 	)
-	(global_label "ENABLE_24V_PWR_OUT_5V"
-		(shape output)
-		(at 96.52 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f3fd9548-f169-4b63-8069-1ec11ccb1c56")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.52 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "UART4_TX_5V"
 		(shape input)
 		(at 226.06 187.96 180)
@@ -5372,28 +5394,6 @@
 		(uuid "fb8007b3-0894-4b81-b7f5-a5b5160863a8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 99.06 287.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "UART2_TX_5V"
-		(shape output)
-		(at 242.57 69.85 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fc48fe52-7f45-458c-9ed5-2e3c00ff9109")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.57 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
