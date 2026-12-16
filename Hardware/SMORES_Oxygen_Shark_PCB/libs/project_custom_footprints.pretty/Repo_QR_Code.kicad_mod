@@ -1,0 +1,73 @@
+(footprint "Repo_QR_Code"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "df37ce82-f0b1-4afe-a4d9-18860d00d687")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Repo_QR_Code"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "515fb723-60b5-4a9d-be87-b7b3000c65cb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3ebf3fd7-f4af-42ab-a3b1-a1cb7ad9a520")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a463786b-f8d5-4b7e-b017-269b87f53b86")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(barcode
+		(at 0 0 720)
+		(layer "F.SilkS")
+		(size 18 18)
+		(text "https://github.com/Girguis-Lab/SMORES-Deep/tree/main/Hardware/SMORES_Oxygen_Shark_PCB/README.md")
+		(text_height 1)
+		(type qr)
+		(ecc_level Q)
+		(hide yes)
+		(knockout no)
+		(uuid "e93c2261-6ed1-442c-9a9c-a5a6030e1284")
+	)
+	(embedded_fonts no)
+)

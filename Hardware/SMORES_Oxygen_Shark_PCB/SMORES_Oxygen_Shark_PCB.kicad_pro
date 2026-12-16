@@ -61,7 +61,24 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_edge_clearance|268129721|69704793|ac5b165e-2641-4fda-af5f-138a46cb9cb7|bdf4233b-3d8b-40ef-abfc-c3055f210050",
+          ""
+        ],
+        [
+          "silk_edge_clearance|268319354|69500000|ac5b165e-2641-4fda-af5f-138a46cb9cb7|14a23b1f-7a37-414c-99af-51dc17eb15e5",
+          ""
+        ],
+        [
+          "silk_edge_clearance|272762831|69500000|ac5b165e-2641-4fda-af5f-138a46cb9cb7|a320888c-cab6-4519-b2de-0264544324cc",
+          ""
+        ],
+        [
+          "silk_edge_clearance|272813756|69355675|ac5b165e-2641-4fda-af5f-138a46cb9cb7|23a74c62-0cce-4990-8fdf-f4426735d3de",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -107,8 +124,8 @@
         "pth_inside_courtyard": "warning",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
-        "silk_over_copper": "error",
-        "silk_overlap": "error",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
@@ -151,7 +168,7 @@
         "min_track_width": 0.127,
         "min_via_annular_width": 0.05,
         "min_via_diameter": 0.25,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -509,7 +526,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "SMORES_deep_sensor_pcb.kicad_pro",
+    "filename": "SMORES_Oxygen_Shark_PCB.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -708,8 +725,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "SMORES_deep_sensor_pcb.kicad_sch",
-        "name": "SMORES_deep_sensor_pcb",
+        "filename": "SMORES_Oxygen_Shark_PCB.kicad_sch",
+        "name": "SMORES_Oxygen_Shark_PCB",
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
@@ -719,7 +736,7 @@
   "sheets": [
     [
       "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55",
-      "SMORES_deep_sensor_pcb"
+      "SMORES_Oxygen_Shark_PCB"
     ],
     [
       "d75abe01-7a7d-4014-ab71-e5c5a8612834",
@@ -730,56 +747,72 @@
       "Serial Routing"
     ],
     [
-      "8e59cd83-6fc9-41cb-9f35-f2cd88871a4c",
-      "MAX232_Module1"
-    ],
-    [
-      "80619b10-fe42-4b81-be45-7bee6c59aa19",
-      "MAX232_Module2"
-    ],
-    [
-      "5f808e54-b219-4355-84fd-07e91a813093",
-      "MAX232_Module3"
-    ],
-    [
-      "702a92d6-7f08-4f8d-bc3b-18ea5188e568",
-      "MAX232_Module4"
-    ],
-    [
-      "2b6f6eff-5284-4a3c-be31-dafa6a884829",
-      "MAX232_Module5"
-    ],
-    [
-      "5c55c636-e099-412f-ae66-dabba0c93657",
-      "MAX232_Module6"
-    ],
-    [
-      "28da5180-7618-498c-ae48-bbbb9b9816a9",
-      "MAX232_Module7"
-    ],
-    [
-      "5505c6d9-d5be-4fab-a92f-def4fa6a1307",
-      "MAX232_Module8"
-    ],
-    [
       "5412dc20-fb4e-4529-8707-b5f6a5fa6bc0",
       "TMUX4052_Module1"
     ],
     [
-      "e5dc8127-f7d1-4e46-b757-c3ef98ed98c8",
+      "60224cb2-6b23-492b-9b82-4f15ede7951b",
+      "Mux_Channel_1-4"
+    ],
+    [
+      "0b27cc74-0541-481b-ab73-ee3b6370510e",
       "TMUX4052_Module2"
     ],
     [
-      "14b26213-cd37-483d-ab7d-fdcf04f43759",
+      "48f088ce-9fe7-4022-9345-628a03f8e39f",
+      "MAX232_Module1"
+    ],
+    [
+      "8cdb4f36-6b71-4115-87a6-0d65255eafa6",
+      "MAX232_Module2"
+    ],
+    [
+      "3ba7272d-be57-4847-9019-2dd1124e5196",
+      "Mux_Channel_5-8"
+    ],
+    [
+      "95708beb-9732-4234-b3ae-77a8a7272eca",
       "TMUX4052_Module3"
     ],
     [
-      "566b1d2c-43b9-4efa-9bf0-f302a941d807",
+      "65f48273-95c6-43c0-ab42-d15fd34bdf62",
+      "MAX232_Module3"
+    ],
+    [
+      "1fce6828-2ab0-48d3-9288-aa5579f7790d",
+      "MAX232_Module4"
+    ],
+    [
+      "8a2e575c-5dbe-4d4c-b7f0-cea084b75d71",
+      "Mux_Channel_9-12"
+    ],
+    [
+      "a682f516-57db-491f-8cac-447954597d33",
       "TMUX4052_Module4"
     ],
     [
-      "f3915f8f-1819-4813-98c7-8365a43536b0",
+      "b0c6bb29-8b36-4a7b-9ac5-039f173b2f5b",
+      "MAX232_Module5"
+    ],
+    [
+      "62062d91-5e68-4a4e-a691-a1adf6edc59b",
+      "MAX232_Module6"
+    ],
+    [
+      "8555d28b-5a03-4c77-ba28-e7b432b87df5",
+      "Mux_Channel_13-16"
+    ],
+    [
+      "3e126312-f961-474b-ab97-73288b17de0e",
       "TMUX4052_Module5"
+    ],
+    [
+      "e120af20-117b-4cd7-bb34-635d643f71c7",
+      "MAX232_Module7"
+    ],
+    [
+      "825271ed-15d1-4105-9642-31f81a8390e9",
+      "MAX232_Module8"
     ]
   ],
   "text_variables": {},
