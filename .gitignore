@@ -101,6 +101,7 @@ fp-info-cache
 
 # Local git-based history (KiCad 9.0+)
 .history/
+.history_trim/
 
 # Local project settings
 *.kicad_prl
