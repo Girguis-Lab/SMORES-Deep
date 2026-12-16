@@ -3959,10 +3959,6 @@
 		(uuid "61794106-c096-4d79-b784-cdd86846d7b7")
 	)
 	(no_connect
-		(at 96.52 68.58)
-		(uuid "7984adf9-2d74-4dcf-8f74-ae6ede38e80a")
-	)
-	(no_connect
 		(at 35.56 71.12)
 		(uuid "a9a9f75e-c3f7-4910-902c-45c4bc1e861d")
 	)
@@ -5070,16 +5066,6 @@
 		)
 		(uuid "8fb0631c-564a-4f96-b39b-2f827bb204a3")
 	)
-	(label "GPIO25"
-		(at 96.52 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9d507609-a820-4ac3-9e87-451a1c0e6633")
-	)
 	(label "GPIO3{slash}SCL1"
 		(at 35.56 48.26 0)
 		(effects
@@ -5182,6 +5168,28 @@
 		(uuid "05548cf7-4f9f-40f1-af1e-67134dc5fe24")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 96.52 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PIPELINE_EN_N"
+		(shape output)
+		(at 96.52 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0f22af64-11af-4829-91e3-6015d208b1f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 96.52 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

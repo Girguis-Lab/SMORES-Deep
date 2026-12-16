@@ -2328,6 +2328,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 327.66) (xy 143.51 331.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4947fcd4-dc5c-4a51-a9b1-c51ae7aef07a")
+	)
+	(wire
+		(pts
 			(xy 161.29 55.88) (xy 153.67 55.88)
 		)
 		(stroke
@@ -2545,6 +2555,16 @@
 			(type default)
 		)
 		(uuid "84087bf7-716e-437e-a620-72c362b861b9")
+	)
+	(wire
+		(pts
+			(xy 143.51 342.9) (xy 143.51 339.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "842c137e-6964-43d7-88c8-23267e9a25a3")
 	)
 	(wire
 		(pts
@@ -2848,6 +2868,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 342.9) (xy 143.51 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccae29d3-d9a6-42e4-8894-1d2b03101e60")
+	)
+	(wire
+		(pts
 			(xy 186.69 83.82) (xy 194.31 83.82)
 		)
 		(stroke
@@ -2915,6 +2945,16 @@
 			(type default)
 		)
 		(uuid "e42ba978-ae98-4ac9-af71-7c61162bf708")
+	)
+	(wire
+		(pts
+			(xy 148.59 327.66) (xy 143.51 327.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4df998e-d5c7-46e9-9aae-62b724ab5827")
 	)
 	(wire
 		(pts
@@ -3162,6 +3202,28 @@
 			)
 		)
 	)
+	(global_label "PIPELINE_EN_N"
+		(shape input)
+		(at 63.5 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1351de5f-99db-430e-8588-e96a0c569d93")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.5 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "MUX_BANK_UART_RX_5V"
 		(shape input)
 		(at 195.58 223.52 180)
@@ -3218,6 +3280,50 @@
 		(uuid "1da9046d-32ed-4753-bead-73c1813d4b1d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 220.98 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PIPELINE_EN_N"
+		(shape input)
+		(at 195.58 278.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1e31694f-bb76-43f2-bc62-382bda083855")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 278.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PIPELINE_EN_N"
+		(shape passive)
+		(at 146.05 342.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "20f54863-1048-4ff2-a64f-b10b75e7bdd8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.05 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3866,28 +3972,6 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape passive)
-		(at 63.5 60.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5a874f72-eac5-4c80-9456-7268c5262bb5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.5 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "PI_UART0_RX"
 		(shape output)
 		(at 153.67 63.5 180)
@@ -4262,6 +4346,28 @@
 			)
 		)
 	)
+	(global_label "+5V"
+		(shape passive)
+		(at 148.59 327.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e64a960-1851-4f43-8f7b-a88bbc39a18e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.59 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "UART0_RX_5V"
 		(shape output)
 		(at 208.28 215.9 90)
@@ -4504,28 +4610,6 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape passive)
-		(at 153.67 60.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "97bf58f4-8495-44bd-a5a3-4561e4f625a4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 153.67 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "PI_UART2_TX"
 		(shape input)
 		(at 63.5 66.04 180)
@@ -4538,28 +4622,6 @@
 		(uuid "99a84196-f27b-4375-a25d-31b0dcc27f9e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 63.5 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 195.58 278.13 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "99ac17f1-27c2-47e2-b822-b101cc83b6ba")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.58 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4890,6 +4952,28 @@
 		(uuid "bd8df1af-c7a8-40a5-9d74-8e2e0878b4ea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 219.71 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PIPELINE_EN_N"
+		(shape input)
+		(at 153.67 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bd9026e2-3876-40d1-b6f1-0819d5f54185")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 153.67 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5944,6 +6028,96 @@
 			(project "SMORES_Oxygen_Shark_PCB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 143.51 335.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "310f724d-2a10-49ab-85a1-cb9bb545df95")
+		(property "Reference" "R18"
+			(at 147.96 334.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47k"
+			(at 147.96 336.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 143.51 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 143.51 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25819"
+			(at 143.51 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9797d510-bec7-4254-aa91-9e8b5b0f859d")
+		)
+		(pin "2"
+			(uuid "d49a78a4-077e-457a-ae72-bf71d5e53573")
+		)
+		(instances
+			(project "SMORES_Oxygen_Shark_PCB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d75abe01-7a7d-4014-ab71-e5c5a8612834"
+					(reference "R18")
 					(unit 1)
 				)
 			)

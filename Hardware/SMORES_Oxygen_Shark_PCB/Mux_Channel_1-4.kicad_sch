@@ -810,6 +810,28 @@
 		)
 		(uuid "fe003c41-aa2e-4f00-a258-6811188ce079")
 	)
+	(global_label "+5V"
+		(shape input)
+		(at 207.01 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0609abae-3c8b-4516-a6ee-1575395ab9eb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 207.01 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "MUX_PORT_A0"
 		(shape input)
 		(at 77.47 81.28 180)
@@ -976,28 +998,6 @@
 		(uuid "67ab477e-342d-4404-9d8f-f992b516409b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 207.01 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+5V"
-		(shape input)
-		(at 207.01 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "693ca0f0-381f-422d-8d27-cd5eb0db168a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 207.01 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

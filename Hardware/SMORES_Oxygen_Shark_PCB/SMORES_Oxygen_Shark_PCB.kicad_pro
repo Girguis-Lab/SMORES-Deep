@@ -295,6 +295,10 @@
       [
         "pin_to_pin|2387600|381000|365c1104-2fa2-4cb6-b78c-0538fb94d54a|afa8159d-06eb-4609-b951-9994077e9aa1|||",
         ""
+      ],
+      [
+        "power_pin_not_driven|2070100|533400|9ec10e7d-5f49-4c29-b3e6-10a2962a4e0e|00000000-0000-0000-0000-000000000000|/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f/60224cb2-6b23-492b-9b82-4f15ede7951b|/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d0ade77f-f416-41cb-a205-9f826960bd3f/60224cb2-6b23-492b-9b82-4f15ede7951b|",
+        "DC-DC output jower supply is open-jumpered, leading to this error"
       ]
     ],
     "meta": {
@@ -730,7 +734,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R18",
     "variants": []
   },
   "sheets": [
